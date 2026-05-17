@@ -1,0 +1,40 @@
+/* BG TYPE TABS */
+  .cloth-type-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .cloth-type-tab {
+    flex: 1;
+    text-align: center;
+    padding: 7px 8px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: var(--border-radius-md);
+    border: 0.5px solid var(--color-border-tertiary);
+    cursor: pointer;
+    color: var(--color-text-secondary);
+    background: var(--color-background-secondary);
+    transition: all 0.12s;
+    user-select: none;
+  }
+
+  .cloth-type-tab:hover {
+    border-color: var(--color-border-secondary);
+    color: var(--color-text-primary);
+  }
+
+  .cloth-type-tab.active {
+    background: #3C3489;
+    border-color: #3C3489;
+    color: #EEEDFE;
+  }
+
+  .cloth-section {
+    display: none;
+  }
+
+  .cloth-section.show {
+    display: block;
+  }
